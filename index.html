@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PRC Redesign</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="top-header">
+
+        <div class="logo-area">
+
+            <div class="logo-box">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrqaO83-U4F4-nOkxFBRGSbdg_5f0bhIrOZscpcUVdKQ&s=10" alt="PRC Logo">
+            </div>
+
+            <div class="title">
+
+                <small>Republic of the Philippines</small>
+
+                <h1>Professional Regulation Commission</h1>
+
+                <p>Professional Regulation Commission Portal</p>
+
+            </div>
+
+        </div>
+
+        <div class="bagong-logo">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPC7LZPqFRUvwT3pXIPgMRONKYncNSqV1LOFesIFnziw&s" alt="Bagong Pilipinas Logo">
+        </div>
+
+    </div>
+
+</header>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo-mobile">
+        PRC
+    </div>
+
+    <ul>
+
+        <li><a href="#">Home</a></li>
+
+        <li><a href="#">Services</a></li>
+
+        <li><a href="#">Examinations</a></li>
+
+        <li><a href="#">News</a></li>
+
+        <li><a href="#">Downloads</a></li>
+
+        <li><a href="#">Contact</a></li>
+
+    </ul>
+
+    <div class="search">
+
+        <input type="text" placeholder="Search">
+
+        <button>
+
+            <i class="fas fa-search"></i>
+
+        </button>
+
+    </div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h2>How can we help you today?</h2>
+
+        <p>
+            Access the most used PRC services quickly and easily.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services">
+
+<h2>Popular Services</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<i class="fas fa-file-signature"></i>
+
+<h3>Board Exam</h3>
+
+<button onclick="service('Board Exam')">
+Go
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-id-card"></i>
+
+<h3>Renew ID</h3>
+
+<button onclick="service('Renew ID')">
+Go
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-certificate"></i>
+
+<h3>Verify License</h3>
+
+<button onclick="service('Verify License')">
+Go
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-check-circle"></i>
+
+<h3>Verify Rating</h3>
+
+<button onclick="service('Verify Rating')">
+Go
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-calendar-check"></i>
+
+<h3>Appointment</h3>
+
+<button onclick="service('Appointment')">
+Go
+</button>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-book-open"></i>
+
+<h3>CPD</h3>
+
+<button onclick="service('CPD')">
+Go
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ANNOUNCEMENTS -->
+
+<section class="news">
+
+<h2>Latest Advisories</h2>
+
+<div class="news-container">
+
+<div class="news-card">
+
+<div class="image">
+    <img src="https://www.prc.gov.ph/uploaded/images/OathTakingandInductionofNewRegisteredAgriculturist.jpg" alt="Online Oathtaking">
+</div>
+
+<h3>Online Oathtaking</h3>
+
+<p>
+
+Registration is now open for online oathtaking.
+
+</p>
+
+<button>Read More</button>
+
+</div>
+
+<div class="news-card">
+
+<div class="image">
+    <img src="https://st4.depositphotos.com/1112664/28107/i/450/depositphotos_281074218-stock-photo-test-answer-sheet-with-pencil.jpg" alt="Licensure Examination">
+</div>
+
+<h3>Licensure Examination</h3>
+
+<p>
+
+Schedule for the upcoming examinations.
+
+</p>
+
+<button>Read More</button>
+
+</div>
+
+<div class="news-card">
+
+<div class="image">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLMmVRANxzZsZdVbxW_T2Cn9pwmI7y9Ndn5kel33KwqY21mGl39eAHquM&s=10" alt="PRC Advisory">
+</div>
+
+<h3>PRC Advisory</h3>
+
+<p>
+
+Latest announcement from the Commission.
+
+</p>
+
+<button>Read More</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EXAM TABLE -->
+
+<section class="exam">
+
+<h2>Upcoming Examinations</h2>
+
+<table>
+
+<tr>
+
+<th>Exam</th>
+
+<th>Date</th>
+
+<th>Status</th>
+
+</tr>
+
+<tr>
+
+<td>Nursing</td>
+
+<td>August 2026</td>
+
+<td>Open</td>
+
+</tr>
+
+<tr>
+
+<td>Architecture</td>
+
+<td>September 2026</td>
+
+<td>Open</td>
+
+</tr>
+
+<tr>
+
+<td>LET</td>
+
+<td>October 2026</td>
+
+<td>Coming Soon</td>
+
+</tr>
+
+</table>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="question">
+
+<button class="accordion">
+
+How do I renew my PRC ID?
+
+</button>
+
+<div class="answer">
+
+Renew through the online portal and schedule an appointment.
+
+</div>
+
+</div>
+
+<div class="question">
+
+<button class="accordion">
+
+How do I verify my license?
+
+</button>
+
+<div class="answer">
+
+Use the Verify License service.
+
+</div>
+
+</div>
+
+<div class="question">
+
+<button class="accordion">
+
+How do I apply for an examination?
+
+</button>
+
+<div class="answer">
+
+Create an account and submit your application online.
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+
+<h2>Contact Us</h2>
+
+<p>
+
+📍 P. Paredes St., Sampaloc, Manila
+
+</p>
+
+<p>
+
+☎ (02) 8736-2248
+
+</p>
+
+<p>
+
+✉ info@prc.gov.ph
+
+</p>
+
+</section>
+
+
+<button id="topBtn">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
